@@ -65,3 +65,7 @@ npm run check
 - 上游原始说明保存在 `docs/UPSTREAM-README*.md`。
 
 许可证与归属见 [LICENSE](LICENSE)、[NOTICE](NOTICE) 和打包运行时的第三方许可证。
+
+## License
+
+linglanxin 的原创扩展与修改采用 [MIT + NO CLAUDE License (MITNC-1.0)](./LICENSE)。上游 DSH Desktop MCP Bridge 代码仍适用 MIT 许可，原许可全文及第三方声明见 [NOTICE](./NOTICE)。

@@ -3,7 +3,7 @@
   "version": "0.2.1-rc3-windows.6",
   "description": "Unofficial, opt-in MCP bridge to an existing official DeepSeek Harness Desktop runtime",
   "type": "module",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "engines": {
     "node": ">=22.19.0",
     "dsh": "0.2.1-rc.3"
